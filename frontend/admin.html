@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+<style>
+  /* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --bg-gradient: radial-gradient(circle at top left, #1e293b, #0f172a);
+  --glass: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.12);
+  --primary: #3b82f6;
+  --primary-light: #60a5fa;
+  --success: #10b981;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  padding: 50px 6%;
+  min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+h1 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h1::before {
+  content: "🛠️";
+  font-size: 26px;
+}
+
+/* =========================
+   TOP BUTTONS
+========================= */
+#logoutBtn,
+#downloadBtn,
+#downloadRedemptionsBtn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  margin-right: 10px;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+}
+
+#logoutBtn {
+  background: linear-gradient(135deg, var(--danger), #dc2626);
+  color: white;
+}
+
+#downloadBtn,
+#downloadRedemptionsBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+}
+
+#logoutBtn:hover,
+#downloadBtn:hover,
+#downloadRedemptionsBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   ADMIN CONTAINER
+========================= */
+.admin-container {
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  padding: 25px;
+  border-radius: 18px;
+  margin-bottom: 40px;
+  animation: fadeUp 0.7s ease forwards;
+  overflow-x: auto;
+}
+
+.admin-container h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-container:nth-of-type(1) h2::before {
+  content: "👨‍🎓";
+}
+
+.admin-container:nth-of-type(2) h2::before {
+  content: "🏪";
+}
+
+/* =========================
+   TABLE STYLING
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+thead {
+  background: rgba(59,130,246,0.15);
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  font-weight: 600;
+  color: var(--primary-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tbody tr {
+  border-top: 1px solid var(--border);
+  transition: 0.3s ease;
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* =========================
+   STATUS BADGES (Dynamic Text)
+========================= */
+td:nth-child(8) {
+  font-weight: 600;
+}
+
+td:nth-child(8):contains("Active") {
+  color: var(--success);
+}
+
+td:nth-child(8):contains("Expired") {
+  color: var(--danger);
+}
+
+/* =========================
+   ACTION BUTTONS (if JS adds buttons)
+========================= */
+td button {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  font-size: 12px;
+  cursor: pointer;
+  margin-right: 5px;
+  transition: 0.2s ease;
+}
+
+td button:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+  body {
+    padding: 40px 20px;
+  }
+
+  #logoutBtn,
+  #downloadBtn,
+  #downloadRedemptionsBtn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  table {
+    min-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  th, td {
+    padding: 10px;
+    font-size: 12px;
+  }
+}
+
+</style></head>
+<body>
+<h1>Admin Dashboard</h1>
+
+<!-- Logout and download buttons -->
+<button id="logoutBtn">Logout</button>
+<button id="downloadBtn">Download Excel</button>
+<button id="downloadRedemptionsBtn">Download Redemptions Excel</button>
+
+<!-- Students Table -->
+<div class="admin-container">
+  <h2>Students</h2>
+  <table id="studentsTable">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Daily Budget</th>
+            <th>Slots/Day</th>
+            <th>Duration (days)</th>
+            <th>Slots Remaining Today</th>
+            <th>Total Slots</th>
+            <th>Start Date & Time</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Rows will be inserted dynamically -->
+    </tbody>
+  </table>
+</div>
+
+<!-- Redemptions Table -->
+<div class="admin-container">
+  <h2>Redemptions</h2>
+  <table id="redemptionsTable">
+    <thead>
+        <tr>
+            <th>Student</th>
+            <th>Code</th>
+            <th>Restaurant</th>
+            <th>Date</th>
+            <th>Amount</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Redemption rows inserted dynamically -->
+    </tbody>
+  </table>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,682 @@
+[
+  {
+    "id": 1771114206937,
+    "name": "Omotayo Favour",
+    "password": "$2b$10$hCNW4PEGzGUo8ETTD4y2ZOhhfPZJyva.EDsOECcAtYabSUNYne4C.",
+    "dailyBudget": 20000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 10000,
+    "durationDays": 10,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 20,
+    "history": [],
+    "status": "declined"
+  },
+  {
+    "id": 1771115800304,
+    "name": "Favour Omotayo",
+    "password": "$2b$10$bjzKv6niMPYMZN28uQb/KOBix8cIOm/vnvD1Sg8JYr/6d2VljKhWa",
+    "dailyBudget": 3000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1500,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "active"
+  },
+  {
+    "id": 1771118422086,
+    "name": "Favour Omotayfo",
+    "password": "$2b$10$5LKoMnGeh.FZhQ548ds2EubiLpnP7CvKh6Pbddgz2tIpUG6qUhZxe",
+    "dailyBudget": 234567,
+    "slotsPerDay": 3,
+    "perSlotAmount": 78189,
+    "durationDays": 345,
+    "slotsRemainingToday": 12,
+    "totalSlotsRemaining": 1026,
+    "history": [
+      {
+        "date": "2026-02-19T14:50:49.438Z",
+        "code": "IS5576",
+        "used": true,
+        "amount": 78189,
+        "restaurant": "Restaurant B"
+      },
+      {
+        "date": "2026-02-20T11:36:15.559Z",
+        "code": "8ZWL0O",
+        "used": true,
+        "amount": 78189,
+        "restaurant": "Restaurant B"
+      },
+      {
+        "date": "2026-02-20T11:37:16.742Z",
+        "code": "PCKMFT",
+        "used": true,
+        "amount": 78189,
+        "restaurant": "Restaurant B"
+      },
+      {
+        "date": "2026-02-20T11:39:49.290Z",
+        "code": "ZE9HIJ",
+        "used": false,
+        "amount": 78189
+      },
+      {
+        "date": "2026-02-20T11:39:54.274Z",
+        "code": "TOYXV7",
+        "used": false,
+        "amount": 78189
+      },
+      {
+        "date": "2026-02-20T11:39:56.927Z",
+        "code": "QPH44R",
+        "used": false,
+        "amount": 78189
+      },
+      {
+        "date": "2026-02-20T11:40:00.069Z",
+        "code": "ZHV8LY",
+        "used": false,
+        "amount": 78189
+      },
+      {
+        "date": "2026-02-20T11:40:05.158Z",
+        "code": "5OLTRF",
+        "used": false,
+        "amount": 78189
+      }
+    ],
+    "status": "active",
+    "lastSlotRefresh": "2026-03-04T06:36:58.695Z"
+  },
+  {
+    "id": 1771192812446,
+    "name": "Omotayo Favour Ayokunnumi",
+    "password": "$2b$10$KxamNHEfig/YaguZJMTKJ.PFJK1uUAHYRjr7EqH1HofGL3EX1bjHq",
+    "dailyBudget": 20000,
+    "slotsPerDay": 3,
+    "perSlotAmount": 6666.666666666667,
+    "durationDays": 30,
+    "slotsRemainingToday": 3,
+    "totalSlotsRemaining": 84,
+    "history": [
+      {
+        "date": "2026-02-18T21:57:33.018Z",
+        "code": "GN6YJ5",
+        "used": false,
+        "amount": 6666.666666666667
+      },
+      {
+        "date": "2026-02-18T21:57:46.531Z",
+        "code": "YH3LTO",
+        "used": false,
+        "amount": 6666.666666666667
+      },
+      {
+        "date": "2026-02-18T21:59:08.346Z",
+        "code": "A7NODH",
+        "used": false,
+        "amount": 6666.666666666667
+      },
+      {
+        "date": "2026-02-19T00:48:14.995Z",
+        "code": "PKOPWJ",
+        "used": true,
+        "amount": 6666.666666666667,
+        "restaurant": "Restaurant A"
+      },
+      {
+        "date": "2026-02-19T00:50:26.614Z",
+        "code": "U8NR3W",
+        "used": false,
+        "amount": 6666.666666666667
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-16T22:00:00.000Z",
+    "lastSlotRefresh": "2026-02-20T09:12:39.800Z"
+  },
+  {
+    "id": 1771195095567,
+    "name": "Omotayo Ayokunnumi",
+    "password": "$2b$10$AZktdd16ZHQRu2VAHzRFCuI1jEwsBG86th2U6qnL5vixgmQis1/7i",
+    "dailyBudget": 3000,
+    "slotsPerDay": 3,
+    "perSlotAmount": 1000,
+    "durationDays": 20,
+    "slotsRemainingToday": 7,
+    "totalSlotsRemaining": 55,
+    "history": [
+      {
+        "date": "2026-02-18T23:33:49.397Z",
+        "code": "TFH9SH",
+        "used": true,
+        "amount": 1000,
+        "restaurant": "Restaurant A"
+      },
+      {
+        "date": "2026-02-19T00:22:38.117Z",
+        "code": "UP90G8",
+        "used": true,
+        "amount": 1000,
+        "restaurant": "Restaurant A"
+      },
+      {
+        "date": "2026-02-20T12:34:35.266Z",
+        "code": "AWJEC5",
+        "used": true,
+        "amount": 1000,
+        "restaurant": "Restaurant B"
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-19T22:38:00.000Z",
+    "lastSlotRefresh": "2026-02-23T16:40:32.304Z"
+  },
+  {
+    "id": 1771450651261,
+    "name": "Omotayo Ayokunnumi ola",
+    "password": "$2b$10$4QdIrmb3N0Vglz1nVY3aIuaf6.l73XInk5LPy0zsJw59nIN0.86be",
+    "dailyBudget": 200000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 100000,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 38,
+    "history": [
+      {
+        "date": "2026-02-18T21:55:48.710Z",
+        "code": "YMHQKU",
+        "used": false,
+        "amount": 100000
+      },
+      {
+        "date": "2026-02-18T21:55:57.220Z",
+        "code": "VAQI3R",
+        "used": false,
+        "amount": 100000
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-18T21:37:00.000Z",
+    "lastSlotRefresh": "2026-02-19T00:45:50.575Z"
+  },
+  {
+    "id": 1771578958391,
+    "name": "Elizabet",
+    "password": "$2b$10$h4I9oekO6XXLIT0HjVZdIuBLTBviv4sTyv.dMfERhEjQqAcN1n4TS",
+    "dailyBudget": 2000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1000,
+    "durationDays": 30,
+    "slotsRemainingToday": 6,
+    "totalSlotsRemaining": 58,
+    "history": [
+      {
+        "date": "2026-02-20T09:16:34.819Z",
+        "code": "JA8CFG",
+        "used": true,
+        "amount": 1000,
+        "restaurant": "Restaurant B"
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-22T09:15:00.000Z",
+    "lastSlotRefresh": "2026-03-04T06:45:56.155Z"
+  },
+  {
+    "id": 1771587830272,
+    "name": "obalola",
+    "password": "$2b$10$ZTNqj6n4tk1wov0BEYBFg.Y9q3rlZOEdUjsIpCW7OYVAoEKekW656",
+    "dailyBudget": 2000,
+    "slotsPerDay": 15,
+    "perSlotAmount": 133.33333333333334,
+    "durationDays": 10,
+    "slotsRemainingToday": 14,
+    "totalSlotsRemaining": 149,
+    "history": [
+      {
+        "date": "2026-02-20T11:44:06.697Z",
+        "code": "NGAPTN",
+        "used": true,
+        "amount": 133.33333333333334,
+        "restaurant": "Restaurant B"
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-20T11:43:00.000Z",
+    "lastSlotRefresh": "2026-02-20T11:43:50.272Z"
+  },
+  {
+    "id": 1771592129010,
+    "name": "Ayomi",
+    "password": "$2b$10$CLH/rFOxADBw8CbPDAsQbOhBYs3YzBfj6dOrKtsV6HiKUZ38/fCs6",
+    "dailyBudget": 3000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1500,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-21T12:55:00.000Z",
+    "lastSlotRefresh": "2026-02-20T12:55:29.010Z"
+  },
+  {
+    "id": 1771592260652,
+    "name": "Ayoola",
+    "password": "$2b$10$l1L6CKWxYX3TvDXSMohZ5O1stqSRvxgTUXoDIQi8vLF/YXmxhxgD6",
+    "dailyBudget": 4000,
+    "slotsPerDay": 4,
+    "perSlotAmount": 1000,
+    "durationDays": 20,
+    "slotsRemainingToday": 8,
+    "totalSlotsRemaining": 80,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T12:57:00.000Z",
+    "lastSlotRefresh": "2026-02-22T14:48:26.043Z"
+  },
+  {
+    "id": 1771593330417,
+    "name": "Ayobaba",
+    "password": "$2b$10$XcmZ6yFDw7q113qiy8Jo1uSqSC9S0uT72bZ79UGqDNcpH2bFG71HW",
+    "dailyBudget": 5000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 2500,
+    "durationDays": 30,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 60,
+    "history": [],
+    "status": "declined",
+    "startDateTime": "2026-02-20T13:15:00.000Z",
+    "lastSlotRefresh": "2026-02-20T13:15:30.417Z"
+  },
+  {
+    "id": 1771593426118,
+    "name": "Ayoomo",
+    "password": "$2b$10$w9O0bJaxyquclu5qc29tdOFylpoIutiRZbN6XIZhdQVO4NGejdP1C",
+    "dailyBudget": 5000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 2500,
+    "durationDays": 20,
+    "slotsRemainingToday": 4,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T11:17:00.000Z",
+    "lastSlotRefresh": "2026-02-23T17:58:41.383Z"
+  },
+  {
+    "id": 1771593902551,
+    "name": "Omotayot",
+    "password": "$2b$10$jJRElMaGERqOvinlYEvPiOPoPHjEbzsWKIGWGeeS3PkhOMj0AFfHK",
+    "dailyBudget": 4000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 2000,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T13:24:00.000Z",
+    "lastSlotRefresh": "2026-02-20T13:25:02.551Z"
+  },
+  {
+    "id": 1771593945864,
+    "name": "Omotayotq",
+    "password": "$2b$10$iNk7YANm1BKevGL.KSY6TOq1.zkFgqwVTyjYXrLWY1fPxPz4gN.rW",
+    "dailyBudget": 234,
+    "slotsPerDay": 443,
+    "perSlotAmount": 0.5282167042889391,
+    "durationDays": 2,
+    "slotsRemainingToday": 443,
+    "totalSlotsRemaining": 886,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T13:25:00.000Z",
+    "lastSlotRefresh": "2026-02-20T13:25:45.864Z"
+  },
+  {
+    "id": 1771594307313,
+    "name": "Omotayota",
+    "password": "$2b$10$I3flsbQQ0I4KK5JQBlc1uuFg532E4yPbzeJfb5zWDTEhWnoNCY372",
+    "dailyBudget": 3456,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1728,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T13:31:00.000Z",
+    "lastSlotRefresh": "2026-02-20T13:31:47.313Z"
+  },
+  {
+    "id": 1771598230771,
+    "name": "omot",
+    "password": "$2b$10$JZlnn5fguax6NP8fPBbn7O/MJtfsbxFHLKxACFTNv35AfuFq3iM8i",
+    "dailyBudget": 4000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 2000,
+    "durationDays": 40,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 80,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T14:37:00.000Z",
+    "lastSlotRefresh": "2026-02-20T14:37:10.771Z"
+  },
+  {
+    "id": 1771600541471,
+    "name": "olami",
+    "email": "mayorwhite01@gmail.com",
+    "password": "$2b$10$ptn.VzhGlxXFPAmFtyGyXO3/SRlJMDKXXgUYw64wBYZTT6LKF9Fv6",
+    "dailyBudget": 3455,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1727.5,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T15:15:00.000Z",
+    "lastSlotRefresh": "2026-02-20T15:15:41.471Z",
+    "resetToken": "5a2863cd6599b7f81724c0f3eb99d5153c900c38",
+    "resetTokenExpiry": 1771604887019
+  },
+  {
+    "id": 1771603351420,
+    "name": "bola",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$6OZBEqGy4M0xMCLFq3ZAe.bPbVZdtUxN1.9tL7uFytR/f2gJEvGo.",
+    "dailyBudget": 2345,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1172.5,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T16:02:00.000Z",
+    "lastSlotRefresh": "2026-02-20T16:02:31.420Z",
+    "resetToken": null,
+    "resetTokenExpiry": null
+  },
+  {
+    "id": 1771604143900,
+    "name": "tayo",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$KgJuy53eugS1p/bR9MpqNO3rxtusoSVgZJHP0bRavbPGf0OsqF9G.",
+    "dailyBudget": 2345,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1172.5,
+    "durationDays": 22,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 44,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T16:15:00.000Z",
+    "lastSlotRefresh": "2026-02-20T16:15:43.900Z"
+  },
+  {
+    "id": 1771606488570,
+    "name": "olani",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$MEd3YsGK7M/zDsA4cK6tH.WW3nW9ebodjjeH4Gt/N1kZwlrmiwN4q",
+    "dailyBudget": 2555555,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1277777.5,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T16:54:00.000Z",
+    "lastSlotRefresh": "2026-02-20T16:54:48.570Z"
+  },
+  {
+    "id": 1771607887967,
+    "name": "mide",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$Cr8cTU3Mdlg5EKrnkDk5ROauPz9Zql3.0Yg/b5K1Uywmc8A25yEQy",
+    "dailyBudget": 23452,
+    "slotsPerDay": 3,
+    "perSlotAmount": 7817.333333333333,
+    "durationDays": 34,
+    "slotsRemainingToday": 3,
+    "totalSlotsRemaining": 102,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-02-20T17:18:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:18:07.967Z"
+  },
+  {
+    "id": 1771607929910,
+    "name": "mile",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$5Ap1Zf4bzLBOiTpzEMwORu7AnMo8wGKTJkpKOm40gn3PCfDPlPJim",
+    "dailyBudget": 23452,
+    "slotsPerDay": 3,
+    "perSlotAmount": 7817.333333333333,
+    "durationDays": 34,
+    "slotsRemainingToday": 3,
+    "totalSlotsRemaining": 102,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:18:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:18:49.910Z"
+  },
+  {
+    "id": 1771608326681,
+    "name": "wedsd",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$yqiTZfxfPNpm9MDaFVNcguVp2L.nrba.8yd4LjsQvBYISw7bvHOMW",
+    "dailyBudget": 23452,
+    "slotsPerDay": 3,
+    "perSlotAmount": 7817.333333333333,
+    "durationDays": 11,
+    "slotsRemainingToday": 3,
+    "totalSlotsRemaining": 33,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:25:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:25:26.681Z"
+  },
+  {
+    "id": 1771608347872,
+    "name": "wedsdw",
+    "email": "mayorwhite02@gmail.com",
+    "password": "$2b$10$6QrkZWpWLjqZxzisYjFtquGFzACn5dicoQvAo38yIfCF1w.pLUqwK",
+    "dailyBudget": 23452,
+    "slotsPerDay": 3,
+    "perSlotAmount": 7817.333333333333,
+    "durationDays": 11,
+    "slotsRemainingToday": 3,
+    "totalSlotsRemaining": 33,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:25:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:25:47.872Z"
+  },
+  {
+    "id": 1771608784856,
+    "name": "olamide",
+    "email": "bola@gmail.com",
+    "password": "$2b$10$uFXO0QSBI/xkr8BsolNLD.QljKhkexgW1q5F9ih9a6DNs1zKGN3YS",
+    "dailyBudget": 2344,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1172,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:23:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:33:04.856Z"
+  },
+  {
+    "id": 1771608811072,
+    "name": "olamidew",
+    "email": "bola@gmail.com",
+    "password": "$2b$10$YQDFLeo/PIGhl0SHCHDH/ePjPsJYFfjla34ZyM260HE.DIU6LCnUK",
+    "dailyBudget": 2344,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1172,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:23:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:33:31.072Z"
+  },
+  {
+    "id": 1771608864129,
+    "name": "dsfgbdsd",
+    "email": "mayorwhite@gmail.com",
+    "password": "$2b$10$3QZopgFQUvPyWC.s9kD0M.pUBRL4T91B56DGkGelsTMSXHACo0a.i",
+    "dailyBudget": 2344,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1172,
+    "durationDays": 23,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 46,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-20T17:34:00.000Z",
+    "lastSlotRefresh": "2026-02-20T17:34:24.129Z"
+  },
+  {
+    "id": 1771613128463,
+    "name": "Olususi Oluwaferanmi",
+    "email": "olususiferanmi@gamil.com",
+    "password": "$2b$10$YFR8yuVep6mnbL1Nam/XEevIEixtH04X3Bn6eKqGeXixvyVcLjLsi",
+    "dailyBudget": 4000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 2000,
+    "durationDays": 30,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 58,
+    "history": [
+      {
+        "date": "2026-02-20T18:47:08.814Z",
+        "code": "L1A41O",
+        "used": true,
+        "amount": 2000,
+        "restaurant": "Restaurant B"
+      },
+      {
+        "date": "2026-02-20T18:49:13.222Z",
+        "code": "RE6LCG",
+        "used": false,
+        "amount": 2000
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-20T18:45:00.000Z",
+    "lastSlotRefresh": "2026-02-23T17:37:26.861Z"
+  },
+  {
+    "id": 1771613856301,
+    "name": "baddo",
+    "email": "opemiposi2002@gmail.com",
+    "password": "$2b$10$/aIBwKiXMUi39F8.V11jPeYbRpq5VdsfEyDYRJ5EuzzVikNQqYEjS",
+    "dailyBudget": 1500,
+    "slotsPerDay": 2,
+    "perSlotAmount": 750,
+    "durationDays": 30,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 56,
+    "history": [
+      {
+        "date": "2026-02-20T19:03:43.853Z",
+        "code": "9PQ2EZ",
+        "used": true,
+        "amount": 750,
+        "restaurant": "Restaurant A"
+      },
+      {
+        "date": "2026-02-22T15:26:54.950Z",
+        "code": "XDFJ",
+        "used": false,
+        "amount": 750
+      },
+      {
+        "date": "2026-02-22T15:27:01.085Z",
+        "code": "SRJS",
+        "used": false,
+        "amount": 750
+      },
+      {
+        "date": "2026-02-22T15:27:04.567Z",
+        "code": "RT5A",
+        "used": false,
+        "amount": 750
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-20T18:56:00.000Z",
+    "lastSlotRefresh": "2026-02-22T15:22:13.677Z"
+  },
+  {
+    "id": 1771771519718,
+    "name": "Eli",
+    "email": "eli@gmail.com",
+    "password": "$2b$10$8EFM7DvgsRJ6xWa.CsQiUO1OZns/08ujlf.GuMNpjus1wegSjXH/G",
+    "dailyBudget": 50000,
+    "slotsPerDay": 5,
+    "perSlotAmount": 10000,
+    "durationDays": 20,
+    "slotsRemainingToday": 4,
+    "totalSlotsRemaining": 99,
+    "history": [
+      {
+        "date": "2026-02-22T14:47:16.028Z",
+        "code": "RMCHL3",
+        "used": true,
+        "amount": 10000,
+        "restaurant": "Restaurant A"
+      }
+    ],
+    "status": "active",
+    "startDateTime": "2026-02-22T14:45:00.000Z",
+    "lastSlotRefresh": "2026-02-22T14:45:19.718Z"
+  },
+  {
+    "id": 1771934804320,
+    "name": "Favour",
+    "email": "mayorwhite03@gmail.com",
+    "password": "$2b$10$p4/TbUqZHRedpmA5rg4o5eEcxVFR.AItjEqcja0juHNiPND4P5rzm",
+    "dailyBudget": 2000,
+    "slotsPerDay": 2,
+    "perSlotAmount": 1000,
+    "durationDays": 20,
+    "slotsRemainingToday": 2,
+    "totalSlotsRemaining": 40,
+    "history": [],
+    "status": "pending",
+    "startDateTime": "2026-02-24T12:06:00.000Z",
+    "lastSlotRefresh": "2026-02-24T12:06:44.321Z",
+    "resetToken": null,
+    "resetTokenExpiry": null
+  },
+  {
+    "id": 1776039679980,
+    "name": "Omotayo",
+    "email": "mayorwhite07@gmail.com",
+    "password": "$2b$10$aUwQ8gTSmhrbwlBqWD5XUuBvUFKFbHiQYSPt3wRzmrTjevPmuX6Xm",
+    "dailyBudget": 120000,
+    "slotsPerDay": 4,
+    "perSlotAmount": 30000,
+    "durationDays": 40,
+    "slotsRemainingToday": 4,
+    "totalSlotsRemaining": 160,
+    "history": [],
+    "status": "active",
+    "startDateTime": "2026-04-13T00:21:00.000Z",
+    "lastSlotRefresh": "2026-04-13T00:21:19.980Z"
+  }
+]

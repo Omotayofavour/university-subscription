@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Login</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+<style>
+    /* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --bg-gradient: radial-gradient(circle at top right, #0f172a, #020617);
+  --glass: rgba(255, 255, 255, 0.05);
+  --border: rgba(255, 255, 255, 0.12);
+  --primary: #6366f1;
+  --primary-light: #818cf8;
+  --danger: #ef4444;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-gradient);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--text-main);
+  padding: 20px;
+}
+
+/* =========================
+   LOGIN CONTAINER
+========================= */
+.login-container {
+  width: 100%;
+  max-width: 420px;
+  background: var(--glass);
+  backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 50px 40px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+  animation: fadeUp 0.8s ease forwards;
+  position: relative;
+}
+
+/* Decorative glow */
+.login-container::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(99,102,241,0.4), transparent 70%);
+  top: -60px;
+  right: -60px;
+  z-index: -1;
+  filter: blur(40px);
+}
+
+/* =========================
+   TITLE
+========================= */
+.login-container h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-container h1::before {
+  content: "🔐";
+  font-size: 24px;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.05);
+  color: var(--text-main);
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+input::placeholder {
+  color: var(--text-muted);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.3);
+  background: rgba(255,255,255,0.08);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(99,102,241,0.4);
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 500px) {
+  .login-container {
+    padding: 40px 25px;
+  }
+
+  .login-container h1 {
+    font-size: 22px;
+  }
+}
+
+.password-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 18px;
+}
+
+.password-container input {
+    width: 100%;
+    padding-right: 40px; /* space for the eye */
+    padding: 14px 16px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,0.05);
+    color: var(--text-main);
+    font-size: 14px;
+}
+
+.password-container .togglePassword {
+    position: absolute;
+    right: 12px;
+    cursor: pointer;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.password-container .togglePassword:hover {
+    color: var(--text-main);
+}
+</style>
+</head>
+<body>
+<div class="login-container">
+    <h1>Admin Login</h1>
+
+<form id="adminLoginForm" autocomplete="off">
+    <input type="text" id="adminUsername" placeholder="Username" required autocomplete="off"><br>
+
+    <div class="password-container">
+        <input type="password" id="adminPassword" placeholder="Password" required autocomplete="new-password">
+        <span class="togglePassword"><i class="fa-regular fa-eye"></i></span>
+    </div>
+
+    <button type="submit">Login</button>
+</form>
+</div>
+
+<script>
+// Clear inputs on page refresh
+window.addEventListener("load", () => {
+    document.querySelectorAll("#adminLoginForm input").forEach(input => {
+        input.value = "";
+    });
+});
+
+// Enable autofill ONLY when user clicks input
+document.querySelectorAll("#adminLoginForm input").forEach(input => {
+    input.addEventListener("focus", () => {
+        if (input.type === "password") {
+            input.setAttribute("autocomplete", "current-password");
+        } else {
+            input.setAttribute("autocomplete", "username");
+        }
+    });
+});
+</script>
+
+<script src="admin-login.js"></script>
+</body>
+</html>

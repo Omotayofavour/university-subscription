@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    /* Hero container takes the remaining viewport height */
+.hero-container {
+    display: flex;
+    justify-content: center; /* horizontal center */
+    align-items: center;     /* vertical center */
+    min-height: calc(100vh - 80px); /* adjust 80px to navbar height */
+    padding: 20px;
+    background: #f4f4f9; /* optional */
+}
+
+/* Auth box styling */
+.auth-box {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Inputs inside auth-box */
+.auth-box input {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Buttons */
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s ease;
+}
+
+
+
+/* Links */
+.auth-box a {
+    text-decoration: none;
+}
+
+.password-container {
+    position: relative;
+}
+
+.togglePassword {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #999;
+}
+
+.toggle-link {
+    margin-top: 10px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">FAVOUR<span>PASS</span>     <button class="signup" id="showLogin">Login</button>
+</div>
+
+
+
+    <button class="primary-btn" id="showRegister">Get Started Today</button>
+
+  <!-- Menu -->
+  <div class="menu" id="menu">
+
+  </div>
+</nav>
+
+
+<!-- HERO -->
+<div class="hero-container">
+    <!-- AUTH CARD -->
+<div class="auth-box">
+
+<!-- Buttons -->
+
+
+<!-- Login Form -->
+<form id="loginForm" style="display:none;" autocomplete="off">
+    <h2>Welcome Back</h2>
+    <input type="text" id="identifier" placeholder="Name or Email" autocomplete="username" required>
+    <div class="password-container">
+        <input type="password" id="loginPassword" placeholder="Password" autocomplete="new-password" required>
+        <span class="togglePassword"><i class="fa-regular fa-eye"></i></span>
+    </div>
+    <button type="submit">Login</button>
+    <p><a href="#" id="forgotPasswordLink">Forgot Password?</a></p>
+    <p class="toggle-link">Don't have an account? <a href="#" id="switchToRegister">Register</a></p>
+</form>
+
+<!-- Register Form -->
+<form id="registerForm" style="display:none;" autocomplete="off">
+    <h2>Create Account</h2>
+    <input type="text" id="name" placeholder="Name" autocomplete="given-name" required>
+    <input type="email" id="email" placeholder="Email" autocomplete="off" required>
+    <div class="password-container">
+        <input type="password" id="password" placeholder="Password" autocomplete="new-password" required minlength="5" maxlength="8">
+        <span class="togglePassword"><i class="fa-regular fa-eye"></i></span>
+    </div>
+    <input type="number" id="dailyBudget" placeholder="Daily Budget" required>
+    <input type="number" id="slotsPerDay" placeholder="Slots Per Day" required>
+    <input type="number" id="durationDays" placeholder="Duration (days)" required>
+    <input type="datetime-local" id="startDateTime" required>
+    <button type="submit">Register</button>
+    <p class="toggle-link">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+</form>
+
+<!-- Reset Password Form -->
+<form id="resetPasswordForm" style="display:none;" autocomplete="off">
+    <h2>Reset Password</h2>
+    <input type="text" id="resetToken" placeholder="Reset Token" required autocomplete="off">
+    <div class="password-container">
+        <input type="password" id="resetPassword" placeholder="Password" required minlength="5" maxlength="8" autocomplete="new-password">
+        <span class="togglePassword"><i class="fa-regular fa-eye"></i></span>
+    </div>
+    <button type="submit">Reset Password</button>
+    <p><a href="#" id="backToLogin">Back to Login</a></p>
+</form>
+
+
+</div>
+
+</div>
+<script>
+// Check URL query parameter
+const params = new URLSearchParams(window.location.search);
+const formToShow = params.get("form"); // will be "register" if link clicked
+
+if (formToShow === "register") {
+    showForm("registerForm");
+} else {
+    showForm("loginForm"); // default
+}
+
+// ===========================
+// FORM SWITCHER
+// ===========================
+function showForm(formId){
+    const forms = ["registerForm","loginForm","resetPasswordForm"];
+    forms.forEach(id=>{
+        document.getElementById(id).style.display =
+            id === formId ? "block" : "none";
+    });
+}
+
+
+// Show login first when page loads
+//showForm("loginForm");
+
+// ===========================
+// BACK TO LOGIN
+// ===========================
+document.getElementById("backToLogin").addEventListener("click", e=>{
+    e.preventDefault();
+    showForm("loginForm");
+});
+
+// ===========================
+// FORGOT PASSWORD CLICK
+// ===========================
+document.getElementById("forgotPasswordLink").addEventListener("click", async e=>{
+    e.preventDefault();
+
+    const email = prompt("Enter your registered email for password reset:");
+    if (!email) return;
+
+    try {
+        const res = await fetch("/api/student/request-reset", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ email })
+        });
+        const data = await res.json();
+        if (!res.ok) return alert(data.message || "Error");
+
+        alert("A reset code has been sent to your email. (In testing, your code is: " + data.token + ")");
+        showForm("resetPasswordForm");
+
+    } catch (err) {
+        console.error(err);
+        alert("Something went wrong while requesting reset.");
+    }
+});
+
+// ===========================
+// RESET PASSWORD SUBMISSION
+// ===========================
+const resetForm = document.getElementById("resetPasswordForm");
+resetForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const token = document.getElementById("resetToken").value.trim();
+    const newPassword = document.getElementById("resetPassword").value.trim();
+
+    if (!token || !newPassword) return alert("Enter both code and new password");
+
+    try {
+        const res = await fetch("/api/student/reset-password", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ token, newPassword })
+        });
+        const data = await res.json();
+        if (!res.ok) return alert(data.message || "Password reset failed");
+
+        alert(data.message);
+        showForm("loginForm");
+
+    } catch (err) {
+        console.error(err);
+        alert("Something went wrong while resetting password.");
+    }
+});
+
+// ===========================
+// TOGGLE PASSWORD VISIBILITY
+// ===========================
+document.querySelectorAll(".togglePassword").forEach(toggle => {
+    const input = toggle.previousElementSibling;
+    const icon = toggle.querySelector("i");
+
+    toggle.addEventListener("click", () => {
+        const type = input.getAttribute("type") === "password" ? "text" : "password";
+        input.setAttribute("type", type);
+
+        icon.classList.toggle("fa-eye-slash");
+        icon.classList.toggle("fa-eye");
+    });
+});
+
+// ===========================
+// REGISTER / LOGIN BUTTONS
+// ===========================
+document.getElementById("showRegister").onclick = () => {
+    showForm("registerForm");
+}
+
+document.getElementById("showLogin").onclick = () => {
+    showForm("loginForm");
+}
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

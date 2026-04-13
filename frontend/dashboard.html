@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<style>
+   /* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --bg-dark: #0f172a;
+  --bg-card: rgba(255, 255, 255, 0.05);
+  --glass: rgba(255, 255, 255, 0.08);
+  --primary: #22d3ee;
+  --accent: #3b82f6;
+  --success: #10b981;
+  --danger: #ef4444;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border: rgba(255,255,255,0.1);
+}
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a);
+  color: var(--text-main);
+  padding: 40px 5%;
+  min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2::before {
+  content: "🎓";
+  font-size: 24px;
+}
+
+#logoutBtn {
+  position: absolute;
+  top: 40px;
+  right: 5%;
+  background: linear-gradient(135deg, var(--danger), #dc2626);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+#logoutBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* =========================
+   CARD BASE STYLE
+========================= */
+#studentInfo,
+#slotsContainer,
+#slotInfo,
+#history {
+  background: var(--bg-card);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 25px;
+  transition: 0.4s ease;
+  animation: fadeUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+#studentInfo:hover,
+#slotsContainer:hover,
+#slotInfo:hover,
+#history:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   SECTION TITLES
+========================= */
+h3 {
+  margin: 35px 0 15px;
+  font-weight: 600;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+h3:nth-of-type(1)::before {
+  content: "📊";
+}
+
+h3:nth-of-type(2)::before {
+  content: "📜";
+}
+
+/* Countdown timer styling */
+#slotCountdown {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #1f7a8c;      /* Nice teal color */
+    background-color: #e0f7fa; /* Soft light background */
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-top: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#slotCountdown.expired {
+    color: #ff5252;      /* Red when expired */
+    background-color: #ffeaea;
+}
+/* =========================
+   STUDENT INFO STYLE
+========================= */
+#studentInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+#studentInfo::before {
+  content: "👤";
+  font-size: 40px;
+}
+
+/* =========================
+   SLOT SECTION
+========================= */
+#slotsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#slotsContainer > * {
+  flex: 1 1 250px;
+  background: var(--glass);
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+#slotsContainer > *:hover {
+  background: rgba(34, 211, 238, 0.1);
+}
+
+/* Circular Stat (if JS injects numbers) */
+.circle-stat {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: conic-gradient(var(--primary) 0% 70%, rgba(255,255,255,0.1) 70%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  margin: auto;
+}
+
+/* =========================
+   SLOT INFO
+========================= */
+#slotInfo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* =========================
+   HISTORY SECTION
+========================= */
+#history > * {
+  padding: 12px 15px;
+  border-bottom: 1px solid var(--border);
+  transition: 0.3s;
+}
+
+#history > *:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+
+  body {
+    padding: 30px 20px;
+  }
+
+  #logoutBtn {
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  #studentInfo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #slotInfo {
+    flex-direction: column;
+  }
+
+  #slotsContainer {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 500px) {
+  h2 {
+    font-size: 22px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+}
+
+</style>
+</head>
+<body>
+<h2>Student Dashboard</h2>
+<button id="logoutBtn">Logout</button>
+
+<!-- Student Info -->
+<div id="studentInfo"></div>
+
+<!-- Slots Section -->
+<h3>Slots</h3> <p id="slotCountdown"></p>
+<div id="slotsContainer"></div>
+<div id="slotInfo"></div>
+
+<!-- Usage History -->
+<h3>Usage History</h3>
+<div id="history"></div>
+
+<script src="dashboard.js"></script>
+
+
+</body>
+</html>

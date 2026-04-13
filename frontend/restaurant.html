@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Restaurant Dashboard</title>
+<style>
+    /* =========================
+   GOOGLE FONT
+========================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+:root {
+  --bg-dark: #0f172a;
+  --bg-gradient: radial-gradient(circle at top left, #1e293b, #0f172a);
+  --glass: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --primary: #3b82f6;
+  --primary-light: #60a5fa;
+  --success: #10b981;
+  --danger: #ef4444;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  padding: 50px 6%;
+  min-height: 100vh;
+}
+
+/* =========================
+   HEADER
+========================= */
+h1 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h1::before {
+  content: "🍽️";
+  font-size: 28px;
+}
+
+#logoutBtn {
+  position: absolute;
+  top: 50px;
+  right: 6%;
+  background: linear-gradient(135deg, var(--danger), #dc2626);
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#logoutBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* =========================
+   SECTION TITLES
+========================= */
+h3 {
+  margin: 40px 0 20px;
+  font-weight: 600;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+h3:nth-of-type(1)::before {
+  content: "🎟️";
+}
+
+h3:nth-of-type(2)::before {
+  content: "📋";
+}
+
+/* =========================
+   REDEEM SECTION CARD
+========================= */
+input,
+#redeemBtn {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+}
+
+input {
+  background: var(--glass);
+  border: 1px solid var(--border);
+  padding: 12px 15px;
+  border-radius: 10px;
+  color: var(--text-main);
+  margin-bottom: 15px;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.3);
+}
+
+#redeemBtn {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#redeemBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(59,130,246,0.4);
+}
+
+/* =========================
+   REDEEM CARD WRAPPER
+========================= */
+h3:nth-of-type(1),
+input,
+#redeemBtn {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+/* =========================
+   TABLE STYLING
+========================= */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-top: 15px;
+  animation: fadeUp 0.8s ease forwards;
+}
+
+thead {
+  background: rgba(59,130,246,0.15);
+}
+
+th,
+td {
+  padding: 14px 16px;
+  text-align: left;
+}
+
+th {
+  font-weight: 600;
+  color: var(--primary-light);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+tbody tr {
+  border-top: 1px solid var(--border);
+  transition: 0.3s ease;
+}
+
+tbody tr:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+/* Amount column styling */
+td:last-child {
+  font-weight: 600;
+  color: var(--success);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+
+  body {
+    padding: 40px 20px;
+  }
+
+  #logoutBtn {
+    position: static;
+    margin-bottom: 20px;
+  }
+
+  input,
+  #redeemBtn {
+    max-width: 100%;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}
+
+</style>
+</head>
+<body>
+<h1>Restaurant Dashboard</h1>
+<button id="logoutBtn">Logout</button>
+
+<h3>Redeem Slot</h3>
+<input type="text" id="studentName" placeholder="Student Name">
+<input type="text" id="slotCode" placeholder="Slot Code">
+<button id="redeemBtn">Redeem</button>
+
+<h3>Redemption History</h3>
+<table id="redemptionTable">
+    <thead>
+        <tr><th>Student</th><th>Code</th><th>Date</th><th>Amount</th></tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="restaurant.js"></script>
+</body>
+</html>
